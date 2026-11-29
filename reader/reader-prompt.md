@@ -144,7 +144,6 @@ ANSWERED
 OWNER VOICE
 - "<quoted sentence>": <the owner narrating, first person in the headline, an argued offer, outside voice, or portable>
 VALUE
-- <N> sentences or bullets in the body
 - "<quoted line>": <what the person loses by cutting it: nothing>
 READING
 - "<quoted sentence>": <the word or turn a reader stumbles on>

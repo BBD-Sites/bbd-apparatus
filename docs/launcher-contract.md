@@ -671,8 +671,8 @@ A token shape is masked in everything handed to the reader and everything it ret
 `VERDICT: fix` is the verdict (the person's own hooks run in the nested session too and
 may wrap the answer in a tag or a closing line, so it need not be the first line);
 reading stops at a `---` trailer; a finding is a `- ` line under one of the nine
-headings that opens with a quote or with `hedge lost:`; `- none` and the sentence count
-are not findings. `fix` holds only with at least one finding. Anything else (no
+headings that opens with a quote or with `hedge lost:`; `- none` is not a finding,
+nor is a count line an older reader may still print. `fix` holds only with at least one finding. Anything else (no
 `claude` on PATH, a timeout, a non-zero exit, no output, an answer out of shape) is
 `send`: no failure of the reader's own can hold a reply back on a desktop home.
 
